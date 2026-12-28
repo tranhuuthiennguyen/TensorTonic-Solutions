@@ -9,3 +9,20 @@ Here you'll find my solutions to various machine learning and deep learning prob
 TensorTonic is a platform where you can implement core algorithms of Machine Learning from scratch.
 
 This repository contains my personal solutions to these problems, automatically synchronized from the platform.
+
+
+<!-- tensortonic:start -->
+# Thien Nguyen Tran Huu's TensorTonic Solutions
+
+Verified machine learning implementations completed on [TensorTonic](https://www.tensortonic.com/?utm_source=github&utm_medium=community&utm_campaign=solutions).
+
+<p align="center">
+  <img src="https://www.tensortonic.com/api/badge/kevinnguyen31415.svg" alt="TensorTonic Verified Solutions" width="100%" />
+</p>
+
+| Problem | Description |
+|---|---|
+| [Implement Sigmoid in NumPy](https://www.tensortonic.com/problems/sigmoid-numpy?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement a vectorized sigmoid activation in NumPy for scalars, lists, vectors, and matrices, including large positive and negative inputs. |
+
+View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/kevinnguyen31415?utm_source=github&utm_medium=community&utm_campaign=solutions)
+<!-- tensortonic:end -->
