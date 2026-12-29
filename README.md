@@ -22,6 +22,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 
 | Problem | Description |
 |---|---|
+| [Logistic Regression Training Loop](https://www.tensortonic.com/problems/logistic-regression-training?utm_source=github&utm_medium=community&utm_campaign=solutions) | Train binary logistic regression in NumPy using sigmoid probabilities, gradient descent, and learned weight and bias parameters. |
 | [Implement Sigmoid in NumPy](https://www.tensortonic.com/problems/sigmoid-numpy?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement a vectorized sigmoid activation in NumPy for scalars, lists, vectors, and matrices, including large positive and negative inputs. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/kevinnguyen31415?utm_source=github&utm_medium=community&utm_campaign=solutions)
